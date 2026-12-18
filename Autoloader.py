@@ -13,7 +13,7 @@
 # Cluster creation - personal compute
 # Create External Location in Unity Catalog using add data add container url and Access connector id
 # Read real time data gen2 - Storage account using access connector
-# Write data ino bronze schema in Unity Catalog file format is delta
+# Write data into bronze schema in Unity Catalog file format is delta
 
 # COMMAND ----------
 
